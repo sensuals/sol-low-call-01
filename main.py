@@ -1,21 +1,23 @@
 """SOL 24h Low Call: one exact lowest-price call for the next 24 hours.
 
-The call is anchored to the tape at build time (8 Dec 2026,
-14:50 UTC): SOL at $59.29 with today's low at $58.66, the Dec 6
-low at $56.49, the Dec 5 low at $53.02, the weekly lower
-Bollinger band at $52.58, a long-liquidation cluster at $56.00
-with 76% of perp accounts long, and the FOMC 25bp hike due
-Wednesday 19:00 UTC. The predicted low, $52.47, sweeps the
-Dec 5 low into that weekly band; the call is wrong above the
-double rejection at $62.97.
+The call is anchored to the tape at the round-1 recheck (9 Dec
+2026, 05:40 WIB): SOL near $59.99 after undercutting the prior
+low to $58.54, the Dec 6 low at $56.49, the Dec 5 low at
+$53.02, the weekly lower Bollinger band at $52.58, the largest
+long-liquidation cluster at $54.50 with 75% of perp accounts
+long, and Wednesday's 19:00 UTC FOMC decision, where a 25bp
+hike is almost fully priced and the dot plot is the swing
+factor. The predicted low, $52.47, sweeps the Dec 5 low into
+that weekly band; the call is wrong above the double
+rejection at $62.97.
 """
 
 import os
 
 ENTRY = (
-    "SOL 24h low $52.47 by Wed 19:00 UTC FOMC 25bp hike: "
-    "$58.66 breaks, $56.49 stops fire; $56.00 liquidation "
-    "cluster drags 76% longs through $53.02 to $52.58 band. "
+    "SOL 24h low $52.47 Wed 19:00 UTC: hawkish dots crack "
+    "$58.54, $56.49 stops fire; $54.50 liquidation cluster "
+    "drags 75% longs through $53.02, sweeping $52.58 band. "
     "Wrong above $62.97."
 )
 
